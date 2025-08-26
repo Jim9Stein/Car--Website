@@ -1,0 +1,67 @@
+element.style {        
+}
+
+html.md-theme-default {          *app.a5feeff2.css:3
+}
+
+html.md-theme-default {          *app.a5feeff2.css:1
+    background-color: var(--md-theme-default-background-variant);
+    color: var(--md-theme-default-text-primary-on-back);
+}
+
+html.md-theme-default {           chunk-vendors.efadcd84.css:5  
+}
+
+:root {                 *app.a5feeff2.css:1
+    --md-theme-default-primary: #6030b1;
+    --md-theme-default-accent: #ff328f;
+    --md-theme-default-theme: light;
+}
+
+:root {                 chunk-vendors.efadcd84.css:5
+}
+
+body, html {
+    max-width: 100vw;
+    overflow-x: hidden;
+}
+
+html {              chunk-vendors.efadcd84.css:5
+
+    height: 100%;
+    box-sizing: border-box;
+    transition: background-color .3s
+        cubic-bezier(.25, .8, .25, 1);
+
+}
+
+* {                 *app.a5feeff2.css:3
+    font-family: Open Sans, sans-serif;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+meta {
+    display: none;
+}
+
+*, :after, :before {      chunk-vendors.efadcd84.css:5  
+    box-sizing: inherit;
+}
+
+html [Attributes Style] {
+    -webkit-locale: "en"
+}
+
+:root {
+    view-transition-name: root;
+}
+
+html {
+    display: block;
+}
+
+
+
+
+
